@@ -30,7 +30,7 @@ class CourseAdmin(admin.ModelAdmin):
 # QuestionAdmin: shows the choices of each question
 class QuestionAdmin(admin.ModelAdmin):
     inlines = [ChoiceInline]
-    list_display = ['content', 'course', 'grade']
+    list_display = ['question_text', 'course', 'grade']
 
 
 # LessonAdmin
